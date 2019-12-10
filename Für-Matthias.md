@@ -31,6 +31,6 @@ Response
     "type":"playerResponse",
     "data":"{
         \"bids\":[],
-        \"auctions\":[{\"uuid\":\"...\",..."
+        \"auctions\":[{\"uuid\":\"...\",...}]
 }
 ```

@@ -1,4 +1,14 @@
 # Requests
+### General
+All commands are based on the format `type` `data` as `JSON` or `MessagePack`. The content of `data` depends on the `type` and usually is another escaped `json` object.
+Example:
+```
+{
+    "type":"write",
+    "data":"Hello World"
+}
+```
+
 ## Search
 ```
 {
@@ -32,5 +42,21 @@ Response
     "data":"{
         \"bids\":[],
         \"auctions\":[{\"uuid\":\"...\",...}]
+}
+```
+
+## ItemDetails
+```
+{
+    "type":"itemDetails",
+    "data":"{\"name\":\"Aspect of the End\"}"
+}
+```
+Response
+```
+{
+    "type":"itemResponse",
+    "data":"{
+        \"prices\":[{\"timestamp\":\"12:56:13 26.11.2019\",\"price\":129000}]
 }
 ```

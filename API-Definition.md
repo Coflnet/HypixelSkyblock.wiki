@@ -45,7 +45,7 @@ Response
 }
 ```
 
-## ItemDetails
+## ItemPrices
 ```
 {
     "type":"itemDetails",
@@ -54,9 +54,55 @@ Response
 ```
 Response
 ```
-{
-    "type":"itemResponse",
-    "data":"{
-        \"prices\":[{\"timestamp\":\"12:56:13 26.11.2019\",\"price\":129000}]
+"type":"itemResponse",
+"data":[{"end":"12:00:00 26.11.2019","price":129000}]
+
+```
+
+## AuctionDetails
+```
+"type":"auctionDetails",
+"data":"2194c8c742b0452d9a3ecd3bd1835013"
+```
+
+Respnse
+```
+"type":"auctionDetailsResponse",
+"data":{
+    "Uuid":"2194c8c742b0452d9a3ecd3bd1835013",
+    "Claimed":false,
+    "Count":64,
+    "StartingBid":10,
+    "Tier":"common",
+    "Category":"blocks",
+    "ItemName":"Cobblestone",
+    "Start":"12:13:00 26.11.2019",
+    "End":"13:00:00 26.11.2019",
+    "Auctioneer":"8d1c61f0704c4d9ab5f8dfa735247e34",
+    "ProfileId":"8d1c61f0704c4d9ab5f8dfa735247e34",
+    "Coop":["2194c8c742b0452d9a3ecd3bd1835013","8d1c61f0704c4d9ab5f8dfa735247e34"],
+    "Bids":[],
+    "AnvilUses":0,
+    "Enchantments":[]
 }
+```
+
+# ItemDetails
+Finds item Details and returns them
+```
+"type":"itemDetails",
+"data":"Cobblestone"
+```
+Response (unfinished)
+```
+"type":"itemDetailsResponse",
+"data":{
+    "name":"Cobblestone",
+    "description":"...",
+    "iconUrl":"https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%3Fid%3DOIP.02_2S0n4Y8mJlXdn66Hd2AAAAA%26pid%3DApi&f=1",
+    "minecraftType":"Coblestone",
+    "category":"blocks",
+    "Tier":"Common"
+}
+
 ```

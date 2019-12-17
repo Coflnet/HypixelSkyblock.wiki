@@ -40,8 +40,8 @@ Response
 {
     "type":"playerResponse",
     "data":"{
-        \"bids\":[],
-        \"auctions\":[{\"uuid\":\"...\",...}]
+        "bids":[{"highestOwn":50,"highestBid":50,"itemName":"Cobblestone","auctionId":"2194c8c742b0452d9a3ecd3bd1835013"}],
+        "auctions":[{"uuid":"...",...}]
 }
 ```
 

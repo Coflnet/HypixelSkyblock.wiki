@@ -40,8 +40,8 @@ Response
 {
     "type":"playerResponse",
     "data":"{
-        "bids":[{"highestOwn":50,"highestBid":50,"itemName":"Cobblestone","auctionId":"2194c8c742b0452d9a3ecd3bd1835013"}],
-        "auctions":[{"uuid":"...",...}]
+        "bids":[{"highestOwn":500,"highestBid":20000,"itemName":"Young Dragon Fragment","auctionId":"6f6c86ec4ef444b79c7d0c4d93ce3e6c","end":"2019-11-25T20:04:39.9410000Z"}],
+        "auctions":["auctionId":"966b091c3f9842c5b736d7c1be1649e0","highestBid":402500,"itemName":"Super Compactor 3000","end":"2019-12-17T20:21:38.5920000Z"]
 }
 ```
 

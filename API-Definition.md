@@ -95,14 +95,16 @@ Finds item Details and returns them
 ```
 Response (unfinished)
 ```
-"type":"itemDetailsResponse",
-"data":{
-    "name":"Cobblestone",
-    "description":"...",
-    "iconUrl":"https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%3Fid%3DOIP.02_2S0n4Y8mJlXdn66Hd2AAAAA%26pid%3DApi&f=1",
-    "minecraftType":"Coblestone",
-    "category":"blocks",
-    "Tier":"Common"
+{"type":"itemDetailsReponse",
+"data":"{\"Name\":\"Cobblestone\",
+    \"AltNames\":null,
+    \"Description\":\"§f§lCOMMON\",
+    \"IconUrl\":\"https://skyblock-backend.coflnet.com/static/4-0.png\",
+    \"Category\":\"blocks\",
+    \"Extra\":\"Cobblestone Cobblestone\",
+    \"Tier\":\"COMMON\",
+    \"MinecraftType\":\"Cobblestone\",
+    \"color\":null}","mId":0}
 }
 
 ```

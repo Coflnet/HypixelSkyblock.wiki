@@ -49,15 +49,19 @@ Response
 ```
 {
     "type":"itemDetails",
-    "data":"{\"name\":\"Aspect of the End\"}"
+    "data":"{"name":"Aspect of the End",reforge:18,enchantments:[[37,6]]}"
 }
 ```
+See [Enchantments](https://github.com/Ekwav/HypixelSkyblock/blob/72690669f317b85329aa7d468d21dbb2f04b2fcc/Data/Enchantments.cs)
+for the enum values. The first Element in the index is the type, and the second is its level.
+
 Response
 ```
 "type":"itemResponse",
 "data":[{"end":"12:00:00 26.11.2019","price":129000}]
 
 ```
+Item Prices are returned as `average per hour` or `average per 3 hours` (when more than a week is requested).
 
 ## AuctionDetails
 ```
@@ -106,5 +110,34 @@ Response (unfinished)
     \"MinecraftType\":\"Cobblestone\",
     \"color\":null}","mId":0}
 }
+
+```
+
+
+## Paginated Player auctions
+```
+{
+    "type":"playerAuctions",
+    "data":"{uuid:"c2e675a014774842a169335019da9f40",amount:1,offset:2}"
+}
+```
+Response
+```
+"type":"playerAuctionsResponse",
+"data":[{"uuid":"f177ad57aba64d51aa7bffbed5d5abd7","highestBid":383333,"itemName":"Super Compactor 3000","end":"2019-12-18T00:21:23.3130000Z"}]
+
+```
+
+## Paginated Player Bids
+```
+{
+    "type":"playerBids",
+    "data":"{uuid:"c2e675a014774842a169335019da9f40",amount:2,offset:2}"
+}
+```
+Response
+```
+"type":"playerBidsResponse",
+"data":"[{"highestOwn":10,"highestBid":10,"itemName":"◆ White Spiral Rune I","uuid":"72cf3a968a404c0a8d3090bb65a551ca","end":"2019-12-26T00:25:29.8750000Z"},{"highestOwn":661,"highestBid":23131,"itemName":"Tarantula Web","uuid":"050c3a119cdf4c5387c077482d58510c","end":"2019-12-26T00:22:35.2780000Z"}]"
 
 ```

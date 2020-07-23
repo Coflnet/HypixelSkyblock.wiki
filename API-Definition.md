@@ -58,7 +58,7 @@ for the enum values. The first Element in the index is the type, and the second 
 Response
 ```
 "type":"itemResponse",
-"data":[{"end":"12:00:00 26.11.2019","price":129000, IconUrl:"https://skyblock-backend.coflnet.com/static/276-0.png"}]
+"data":[{"end":"12:00:00 26.11.2019","price":129000}]
 
 ```
 Item Prices are returned as `average per hour` or `average per 3 hours` (when more than a week is requested).

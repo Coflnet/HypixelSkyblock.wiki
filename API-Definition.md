@@ -45,11 +45,11 @@ Response
 }
 ```
 
-## ItemPrices
+## ItemDetails
 ```
 {
     "type":"itemDetails",
-    "data":"{"name":"Aspect of the End",reforge:18,enchantments:[[37,6]]}"
+    "data":"{"name":"Aspect of the End",reforge:18,enchantments:[[37,6]], IconUrl:"https://skyblock-backend.coflnet.com/static/276-0.png"}"
 }
 ```
 See [Enchantments](https://github.com/Ekwav/HypixelSkyblock/blob/72690669f317b85329aa7d468d21dbb2f04b2fcc/Data/Enchantments.cs)

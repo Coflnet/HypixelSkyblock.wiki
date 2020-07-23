@@ -45,11 +45,11 @@ Response
 }
 ```
 
-## ItemDetails
+## ItemPrices
 ```
 {
-    "type":"itemDetails",
-    "data":"{"name":"Aspect of the End",reforge:18,enchantments:[[37,6]], IconUrl:"https://skyblock-backend.coflnet.com/static/276-0.png"}"
+    "type":"itemPrices",
+    "data":"{"name":"Aspect of the End",reforge:18,enchantments:[[37,6]]}"
 }
 ```
 See [Enchantments](https://github.com/Ekwav/HypixelSkyblock/blob/72690669f317b85329aa7d468d21dbb2f04b2fcc/Data/Enchantments.cs)
@@ -58,7 +58,7 @@ for the enum values. The first Element in the index is the type, and the second 
 Response
 ```
 "type":"itemResponse",
-"data":[{"end":"12:00:00 26.11.2019","price":129000}]
+"data":[{"end":"12:00:00 26.11.2019","price":129000, IconUrl:"https://skyblock-backend.coflnet.com/static/276-0.png"}]
 
 ```
 Item Prices are returned as `average per hour` or `average per 3 hours` (when more than a week is requested).

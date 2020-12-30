@@ -141,3 +141,44 @@ Response
 "data":"[{"highestOwn":10,"highestBid":10,"itemName":"◆ White Spiral Rune I","uuid":"72cf3a968a404c0a8d3090bb65a551ca","end":"2019-12-26T00:25:29.8750000Z"},{"highestOwn":661,"highestBid":23131,"itemName":"Tarantula Web","uuid":"050c3a119cdf4c5387c077482d58510c","end":"2019-12-26T00:22:35.2780000Z"}]"
 
 ```
+
+## FullSearch
+```
+{
+    "type":"fullSearch",
+    "data":"li"
+}
+```
+Response
+```
+data: "[{"name":"Lion","id":"PET_LION","type":"item","iconUrl":"URL",{"name":"lik0","id":"35a475f5e5ee4e9eb95fba146e2d868a","type":"player","iconUrl":"URL"},{"name":"lior","id":"12f1abcc952d46b0915fc6b0a067a73b","type":"player","iconUrl":"URL"},{"name":"lij_","id":"1a55161fddc34b2990faacf2db198434","type":"player","iconUrl":"URL",{"name":"Liam","id":"2c8e8bb81a5845b9b023e060a0296e15","type":"player","iconUrl":"URL"}]"
+type: "searchResponse"
+```
+
+## TrackSearch
+Should be called when a search suggestion (from `fullSearch` is selected).
+Used to order future search response suggestions.
+The values are:
+ * `id` the id from `fullSearch`
+ * `type` the type from `fullSarch` 
+```
+{
+    type:"trackSearch",
+    data:"{"id":"0938d042abba47cfb74db7ad8839f28d","type":"player"}"
+}
+```
+This command doesn't generate a response
+
+## PlayerName
+Returns the Name of a player
+```
+{
+    type:"playerName",
+    data:"0938d042abba47cfb74db7ad8839f28d"
+}
+```
+Response:
+{
+    type:"nameResponse",
+    data:"mar0x"
+}

@@ -178,7 +178,9 @@ Returns the Name of a player
 }
 ```
 Response:
+```
 {
     type:"nameResponse",
     data:"mar0x"
 }
+```

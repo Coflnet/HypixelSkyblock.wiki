@@ -188,3 +188,41 @@ Response:
     data:"mar0x"
 }
 ```
+
+## Subscribe
+You can subscribe to auction updates. 
+```
+{
+    type:"subscribe",
+    data:"uuid"
+}
+```
+* `uuid` is either a player or auctions uuid you want to get updates for
+
+Response
+```
+{
+    type:"subscribeResponse",
+    data:"success"
+}
+
+{
+    type:"updateAuction",
+    data:"[... auctionDetails]"
+}
+```
+## Unsubscribe
+Inverse of `subscribe` should be executed when updates are no longer needed.
+```
+{
+    type:"unsubscribe",
+    data:"uuid"
+}
+```
+Response
+```
+{
+    type:"unsubscribeResponse",
+    data:"unsubscribed"
+}
+```

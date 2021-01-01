@@ -73,21 +73,19 @@ Respnse
 ```
 "type":"auctionDetailsResponse",
 "data":{
-    "Uuid":"2194c8c742b0452d9a3ecd3bd1835013",
-    "Claimed":false,
-    "Count":64,
-    "StartingBid":10,
-    "Tier":"common",
-    "Category":"blocks",
-    "ItemName":"Cobblestone",
-    "Start":"12:13:00 26.11.2019",
-    "End":"13:00:00 26.11.2019",
-    "Auctioneer":"8d1c61f0704c4d9ab5f8dfa735247e34",
-    "ProfileId":"8d1c61f0704c4d9ab5f8dfa735247e34",
-    "Coop":["2194c8c742b0452d9a3ecd3bd1835013","8d1c61f0704c4d9ab5f8dfa735247e34"],
-    "Bids":[],
-    "AnvilUses":0,
-    "Enchantments":[]
+    "uuid":"2194c8c742b0452d9a3ecd3bd1835013",
+    "count":64,
+    "startingBid":10,
+    "tier":"common",
+    "category":"blocks",
+    "itemName":"Cobblestone",
+    "start":"12:13:00 26.11.2019",
+    "end":"13:00:00 26.11.2019",
+    "auctioneer":"8d1c61f0704c4d9ab5f8dfa735247e34",
+    "profileId":"8d1c61f0704c4d9ab5f8dfa735247e34",
+    "bids":[],
+    "anvilUses":0,
+    "enchantments":[]
 }
 ```
 
@@ -101,7 +99,6 @@ Response (unfinished)
 ```
 {"type":"itemDetailsReponse",
 "data":"{\"Name\":\"Cobblestone\",
-    \"AltNames\":null,
     \"Description\":\"§f§lCOMMON\",
     \"IconUrl\":\"https://skyblock-backend.coflnet.com/static/4-0.png\",
     \"Category\":\"blocks\",

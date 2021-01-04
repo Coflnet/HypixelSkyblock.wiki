@@ -223,3 +223,23 @@ Response
     data:"unsubscribed"
 }
 ```
+
+## PricerDicer
+Next generation itemPrices. Requires the Tag of the Item in the name field.
+Returns faster if no filter options (reforge or enchantments) are passed.
+```
+{
+    "type":"pricerdicer",
+    "data":"{"name":"ASPECT_OF_THE_END",reforge:18,enchantments:[[37,6]]}"
+}
+```
+
+Response:
+```
+{"filterable":false,
+ "prices":[
+    ...
+    {"min":1000000,"max":1079960,"avg":1046950,"volume":15141,"time":"2020-12-31T00:00:00.0000000Z"},
+    {"min":980002,"max":1066680,"avg":1023300,"volume":14537,"time":"2021-01-01T00:00:00.0000000Z"}
+]}
+```

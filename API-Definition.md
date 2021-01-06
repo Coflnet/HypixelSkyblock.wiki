@@ -244,3 +244,43 @@ Response:
     {"min":980002,"max":1066680,"avg":1023300,"volume":14537,"time":"2021-01-01T00:00:00.0000000Z"}
 ]}
 ```
+
+## SetConId
+Sets a unique connectionId that should be the same if you reconnect. This is used to preserve subscriptions over reopens. It should be saved and reused for at least the session length.
+```
+{
+    "type":"setConId",
+    "data":"randomUuid"
+}
+```
+
+## PremiumExpiration
+Gets the timestamp untila a given user has Premium.
+```
+{
+    "type":"premiumExpiration",
+    "data":"userId"
+}
+```
+Response:
+```
+{
+    "type":"premiumExpiration",
+    "data":"2021-01-04T00:00:00.0000000Z"
+}
+`data` can also be `null` if the user never had premium before.
+
+## PaymentSession
+```
+{
+    "type":"paymentSession",
+    "data":"userId"
+}
+```
+Response:
+```
+{
+    "type":"checkoutSession",
+    "data":"stripeSessionId"
+}
+```

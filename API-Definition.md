@@ -284,3 +284,19 @@ Response:
     "data":"stripeSessionId"
 }
 ```
+
+## Version
+Returns the app version. All caches should be cleared, when the response of this command changes. 
+```
+{
+    "type":"version"
+    "data":""
+}
+```
+Response
+```
+{
+    "type":"version",
+    "data":"6"
+}
+```

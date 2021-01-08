@@ -268,6 +268,7 @@ Response:
     "type":"premiumExpiration",
     "data":"2021-01-04T00:00:00.0000000Z"
 }
+```
 `data` can also be `null` if the user never had premium before.
 
 ## PaymentSession

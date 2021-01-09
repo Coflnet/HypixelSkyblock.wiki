@@ -201,7 +201,9 @@ Returns faster if no filter options (reforge or enchantments) are passed.
 
 Response:
 ```
-{"filterable":false,
+{
+  "filterable":true,
+  "bazaar":false,
  "prices":[
     ...
     {"min":1000000,"max":1079960,"avg":1046950,"volume":15141,"time":"2020-12-31T00:00:00.0000000Z"},

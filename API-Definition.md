@@ -187,43 +187,7 @@ Response:
 }
 ```
 
-## Subscribe
-You can subscribe to auction updates. 
-```
-{
-    type:"subscribe",
-    data:"uuid"
-}
-```
-* `uuid` is either a player or auctions uuid you want to get updates for
 
-Response
-```
-{
-    type:"subscribeResponse",
-    data:"success"
-}
-
-{
-    type:"updateAuction",
-    data:"[... auctionDetails]"
-}
-```
-## Unsubscribe
-Inverse of `subscribe` should be executed when updates are no longer needed.
-```
-{
-    type:"unsubscribe",
-    data:"uuid"
-}
-```
-Response
-```
-{
-    type:"unsubscribeResponse",
-    data:"unsubscribed"
-}
-```
 
 ## PricerDicer
 Next generation itemPrices. Requires the Tag of the Item in the name field.
@@ -301,3 +265,67 @@ Response
     "data":"6"
 }
 ```
+
+## SetGoogle
+Sets the google account id for this connection
+```
+{
+    type:"setGoogle",
+    data:"--id--"
+}
+```
+No response
+
+## Subscribe
+Subscribes to some event to receive push notifications.
+```
+{
+    type:"subscribe",
+    data:{"topic":"BOOSTER_COOKIE","price":0,type:1}
+}
+
+
+## Subscriptions
+List current subscriptions
+```
+{
+    type:"subscriptions",
+    data:""
+}
+```
+Response:
+```
+    type: "subscriptions",
+    data: "[{"topicId":"BOOSTER_COOKIE","price":0,"type":1}]"
+```
+
+## Unsubscribe
+Unsubscribes from a subscription. Expects the format returned by `subscriptions`. Will unsubscribe from multiple subscriptions if they are the same.
+```
+    type:"unsubscribe",
+    data: {"topic":"BOOSTER_COOKIE","price":0,type:1}
+```
+Response:
+```
+{
+    type: "unsubscribed", 
+    data: "1"
+}
+```
+Returns the amount of remove subscriptions
+
+## Token
+Sets a firebase token to push notification to
+```
+{
+    "token",
+    data:{"name":"uniqueName",token:"--token--"}
+}
+```
+Errors:
+```
+{
+    type: "error", 
+    data: "{"Slug":"no_premium","Message":"You need premium to add multiple devices"}"
+```
+Multiple devices is a premium feature.

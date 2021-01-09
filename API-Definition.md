@@ -309,14 +309,14 @@ List current subscriptions
 Response:
 ```
     type: "subscriptions",
-    data: "[{"topicId":"BOOSTER_COOKIE","price":0,"type":1}]"
+    data: "[{"topicId":"BOOSTER_COOKIE","price":0,"type":2}]"
 ```
 
 ## Unsubscribe
 Unsubscribes from a subscription. Expects the format returned by `subscriptions`. Will unsubscribe from multiple subscriptions if they are the same.
 ```
     type:"unsubscribe",
-    data: {"topic":"BOOSTER_COOKIE","price":0,type:1}
+    data: {"topic":"BOOSTER_COOKIE","price":0,type:2}
 ```
 Response:
 ```

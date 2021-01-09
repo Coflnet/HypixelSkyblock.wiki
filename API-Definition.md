@@ -283,6 +283,19 @@ Subscribes to some event to receive push notifications.
     type:"subscribe",
     data:{"topic":"BOOSTER_COOKIE","price":0,type:1}
 }
+```
+`type` is the following `ENUM`
+```
+enum SubType {
+    NONE = 0,
+    PRICE_LOWER_THAN = 1,
+    PRICE_HIGHER_THAN = 2,
+    OUTBID = 4,
+    SOLD = 8,
+    BIN = 16,
+    USE_SELL_NOT_BUY = 32
+}
+```
 
 
 ## Subscriptions

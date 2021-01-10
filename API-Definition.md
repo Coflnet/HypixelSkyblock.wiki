@@ -269,11 +269,11 @@ Response
 ```
 
 ## SetGoogle
-Sets the google account id for this connection
+Sets the google account id for this connection. It expects the `id_token` of the GoogleLogin response as string parameter. (`tokenObj.id_token`)
 ```
 {
     type:"setGoogle",
-    data:"--id--"
+    data:"eyJh..."
 }
 ```
 No response

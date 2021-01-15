@@ -238,10 +238,11 @@ Response:
 `data` can also be `null` if the user never had premium before.
 
 ## PaymentSession
+Creates a checkout session for a given product
 ```
 {
     "type":"paymentSession",
-    "data":"userId"
+    "data":"productId"
 }
 ```
 Response:

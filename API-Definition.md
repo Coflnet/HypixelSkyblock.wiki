@@ -331,11 +331,11 @@ Response:
 Returns the amount of remove subscriptions
 
 ## Token
-Sets a firebase token to push notification to
+Sets a firebase token to push notification with
 ```
 {
     "token",
-    data:{"name":"uniqueName",token:"--token--"}
+    data:{"name":"name or connectionId",token:"--token--"}
 }
 ```
 Errors:
@@ -344,4 +344,4 @@ Errors:
     type: "error", 
     data: "{"Slug":"no_premium","Message":"You need premium to add multiple devices"}"
 ```
-Multiple devices is a premium feature.
+Multiple devices is currently a premium feature.

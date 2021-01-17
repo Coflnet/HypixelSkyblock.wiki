@@ -345,3 +345,19 @@ Errors:
     data: "{"Slug":"no_premium","Message":"You need premium to add multiple devices"}"
 ```
 Multiple devices is currently a premium feature.
+
+## GetReforges
+Returns an array of known Reforges as string.
+```
+{
+    type: "getReforges",
+    data: ""
+}
+```
+Response:
+```
+{
+    type: "getReforgesResponse",
+    data: ["None","Demonic","Forceful","Gentle","Godly", ... ]
+}
+```

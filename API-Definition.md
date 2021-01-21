@@ -191,13 +191,15 @@ Response:
 
 ## PricerDicer
 Next generation itemPrices. Requires the Tag of the Item in the name field.
-Returns faster if no filter options (reforge or enchantments) are passed.
+Returns faster if no filter options (reforge or enchantments) are passed.  
 ```
 {
     "type":"pricerdicer",
-    "data":"{"name":"ASPECT_OF_THE_END",reforge:18,enchantments:[[37,6]]}"
+    "data":"{"name":"ASPECT_OF_THE_END",reforge:18,enchantments:[[37,6],[42,3]}"
 }
 ```
+The ids for `reforge` and `enchantments` can be retrieved with `getReforges` and `getEnchantments`.
+`enchantments` is an Array of `enchantment` wich itself consist of `[typeId,level]`.
 
 Response:
 ```
@@ -347,7 +349,7 @@ Errors:
 Multiple devices is currently a premium feature.
 
 ## GetReforges
-Returns an array of known Reforges as string.
+Returns an array of known Reforges.
 ```
 {
     type: "getReforges",
@@ -358,6 +360,32 @@ Response:
 ```
 {
     type: "getReforgesResponse",
-    data: ["None","Demonic","Forceful","Gentle","Godly", ... ]
+    data: [{label: "None", id: 0},
+          {label: "Demonic", id: 1},
+          {label: "Forceful", id: 2}, 
+           ... 
+          {label: "Any", id: 126}
+    ]
+}
+```
+
+## GetEnchantments
+Returns an array of known Enchantments with their ids.
+```
+{
+    type: "getEnchantments",
+    data: ""
+}
+```
+Response:
+```
+{
+    type: "getReforgesResponse",
+    data: [{"label":"unknown","id":0},
+           {"label":"cleave","id":1}, 
+           ... 
+           {label: "None", id: 98},
+           {label: "Any", id: 126}
+    ]
 }
 ```

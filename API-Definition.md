@@ -332,12 +332,12 @@ Response:
 ```
 Returns the amount of remove subscriptions
 
-## Token
-Sets a firebase token to push notification with
+## Token alias addDevice
+Adds a device with firebase token to push notification to
 ```
 {
-    "token",
-    data:{"name":"name or connectionId",token:"--token--"}
+    "addDevice",
+    data:{"name":"unique name or connectionId",token:"--token--"}
 }
 ```
 Errors:

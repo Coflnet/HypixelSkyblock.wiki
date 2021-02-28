@@ -389,3 +389,27 @@ Response:
     ]
 }
 ```
+
+## getDevices
+```
+{
+    type: "getDevices"
+}
+```
+Requires the [SetGoogle](#SetGoogle) Command to be called first
+
+Response:
+```
+{type: "devices", 
+data: [{"conId":null,"name":"","token":"dLS9L9-GkIrJ6gea…RQl1vYxKgo_qGb9qpdU"}]
+```
+## deleteDevice
+```
+{
+    type: "getDevices",
+    data: "deviceName"
+}
+```
+Requires the [SetGoogle](#SetGoogle) Command to be called first.
+The deviceName is the `name` property of the array elements of [getDevices](#getDevices).
+Also the `name` property passed with Command [Token](#Token)

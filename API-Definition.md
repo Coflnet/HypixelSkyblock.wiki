@@ -391,6 +391,7 @@ Response:
 ```
 
 ## getDevices
+Get a list of all device of a user
 ```
 {
     type: "getDevices"
@@ -404,6 +405,7 @@ Response:
 data: [{"conId":null,"name":"","token":"dLS9L9-GkIrJ6gea…RQl1vYxKgo_qGb9qpdU"}]
 ```
 ## deleteDevice
+Deletes a device of an user
 ```
 {
     type: "getDevices",
@@ -413,3 +415,12 @@ data: [{"conId":null,"name":"","token":"dLS9L9-GkIrJ6gea…RQl1vYxKgo_qGb9qpdU"}
 Requires the [SetGoogle](#SetGoogle) Command to be called first.
 The deviceName is the `name` property of the array elements of [getDevices](#getDevices).
 Also the `name` property passed with Command [Token](#Token)
+
+## TestNotification
+Sends a test notification to a device
+```
+{
+    type:"testNotification",
+    data: "deviceName"
+}
+```

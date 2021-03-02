@@ -424,3 +424,19 @@ Sends a test notification to a device
     data: "deviceName"
 }
 ```
+
+## RecentAuctions
+Returns the most recent auction of a filterquery. (5 auctions by default)
+```
+{
+    type:"recentAuctions",
+    data:{"name":"ASPECT_OF_THE_END","start":1611247400,"reforge":126,"enchantments":[[98,7]]}
+}
+```
+Response:
+```
+{ 
+    type:"auctionResponse",
+    data: [{"end":"2021-01-21T21:39:38.0Z","price":199542,"seller":"6...4e820","uuid":"783f0e381...f02"}]
+}
+```

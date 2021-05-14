@@ -490,7 +490,7 @@ Response:
 ```
 {
     type:"flips"
-    data:[{uuid: "9de005bd3ebe4588b059bea4a1476959", name: "Enchanted Book", volume: 59.999973}]
+    data:[{median: 196000, cost: 170000, uuid: "a25bbaf9e0504a31adc0b63eeb8b502e", name: "Potion Affinity Artifact", volume: 59.999943}]
 }
 ```
 The volume is the 24 hour volume of a given flip item.

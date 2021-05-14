@@ -191,21 +191,21 @@ Response:
 
 ## PricerDicer
 Next generation itemPrices. Requires the Tag of the Item in the name field.
-Returns faster if no filter options (reforge or enchantments) are passed.  
+Returns faster if no filter options are passed.  
 ```
 {
     "type":"pricerdicer",
-    "data":"{"name":"ASPECT_OF_THE_END",reforge:18,enchantments:[[37,6],[42,3]}"
+    "data":"{"name":"ASPECT_OF_THE_END","filter":{"Enchantment":"sharpness","EnchantLvl":"6"}}"
 }
 ```
-The ids for `reforge` and `enchantments` can be retrieved with `getReforges` and `getEnchantments`.
-`enchantments` is an Array of `enchantment` wich itself consist of `[typeId,level]`.
+Options for filters are retrievable with `getFilter`.
 
 Response:
 ```
 {
   "filterable":true,
   "bazaar":false,
+  filters: ["EndBefore", "EndAfter", "Reforge", "Enchantment", "EnchantLvl"]
  "prices":[
     ...
     {"min":1000000,"max":1079960,"avg":1046950,"volume":15141,"time":"2020-12-31T00:00:00.0000000Z"},
@@ -440,3 +440,58 @@ Response:
     data: [{"end":"2021-01-21T21:39:38.0Z","price":199542,"seller":"6...4e820","uuid":"783f0e381...f02"}]
 }
 ```
+
+## GetFilter
+Returns a filters optons
+```
+{
+    type:"getFilter",
+    data:"PetLevel"
+}
+```
+Response:
+```
+data: {
+   longType: "Equal, NUMERICAL"
+   name: "PetLevel"
+   options: ["1", "100"]
+   type: 17
+}
+```
+In case the filter is marked as NUMERICAL or DATE, the options specify a range. otherwise there should be a dropdown.
+The `longType` is for reference only it will be removed in the future.
+```
+    public enum FilterType
+    {
+        Equal = 1,
+        HIGHER = 2,
+        LOWER = 4,
+        DATE = 8,
+        NUMERICAL = 16
+    }
+```
+
+## SubFlip
+Subscribes to the fliper. This will push the command `flip` with the same format as `getFlips`.
+```
+{
+    type:"subFlip"
+}
+```
+
+## getFlips
+Returns a list of recent flips
+```
+{
+    type:"getFlips"
+}
+```
+Response:
+```
+{
+    type:"flips"
+    data:[{uuid: "9de005bd3ebe4588b059bea4a1476959", name: "Enchanted Book", volume: 59.999973}]
+}
+```
+The volume is the 24 hour volume of a given flip item.
+It is capped at 60 and if it is almost 60 should be noted in the ui that it is "more than 60".

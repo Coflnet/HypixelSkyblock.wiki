@@ -495,3 +495,49 @@ Response:
 ```
 The volume is the 24 hour volume of a given flip item.
 It is capped at 60 and if it is almost 60 should be noted in the ui that it is "more than 60".
+
+## newPlayers
+Returns the most recently updated/found players
+```
+{
+    type:"newPlayers"
+}
+```
+Response:
+```
+{
+    type:"newPlayersResponse"
+    data:[{name: "ratooon0000",time: "2021-06-11T14:30:17.0000000Z",uuid: "497dda468de744edb1b214be3c269ad5"}]
+}
+```
+
+## newItems
+Returns the most recently found items
+```
+{
+    type:"newItems"
+}
+```
+Response:
+```
+{
+    type:"newItemsResponse"
+    data:[{icon: "https://sky.coflnet.com/static/261-0.png", name: "Terminator", tag: "TERMINATOR"}]
+}
+```
+
+
+## popularSearches
+Returns popular/trending sites
+```
+{
+    type:"popularSearches"
+}
+```
+Response:
+```
+{
+    data:[{title: "display title", url: "/item/STONE"}]
+}
+```
+

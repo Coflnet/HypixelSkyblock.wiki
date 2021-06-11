@@ -541,3 +541,40 @@ Response:
 }
 ```
 
+## endedAuctions
+Returns just ended auctions
+```
+{
+    type:"endedAuctions"
+}
+```
+Response:
+```
+{
+    data:[{end: "2021-06-11T19:01:32.0000000Z"
+        playerName: "SirGli1tchWhales"
+        price: 0
+        seller: "f37c9f4dd1504e02a6274a1442717d8c"
+        uuid: "ca037db34aeb46248f8c482f95bdc616"}]
+}
+```
+
+## newAuctions
+Returns new auctions (recently created)
+```
+{
+    type:"newAuctions"
+}
+```
+Response:
+```
+{
+    data:[{end: "2021-06-11T19:01:32.0000000Z"
+        playerName: "Trayyyo"
+        price: 0
+        seller: "6b6c790a1cd84c00b94693cd9f3fda42"
+        uuid: "ca037db34aeb46248f8c482f95bdc616"}]
+}
+```
+
+

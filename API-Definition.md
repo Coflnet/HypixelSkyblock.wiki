@@ -576,5 +576,31 @@ Response:
         uuid: "ca037db34aeb46248f8c482f95bdc616"}]
 }
 ```
+## getRefInfo
+Returns information about refered users 
+```
+{
+    type:"getRefInfo"
+}
+```
+Response:
+```
+{
+    refId:"uniqueId",
+    count:0,
+    receivedTime:"timespan",
+    bougthPremium:0
+}
+```
+`bougthPremium` is the count of users that bought premium. If a refered user buys premium the user who created the link receives 3 extra days.
 
-
+## setRef
+Sets the users who refereed this user.  
+Caution: this can only be executed once for every user.
+```
+{
+    type:"setRef",
+    data:"uniqueId"
+}
+```
+The `uniqueId` has to match `refId` from `getRefInfo`

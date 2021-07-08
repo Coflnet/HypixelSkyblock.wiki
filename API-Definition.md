@@ -9,60 +9,6 @@ Example:
 }
 ```
 
-## Search
-```
-{
-    "type":"search",
-    "data":"there"
-}
-```
-Response:
-```
-{
-    "type":"searchResponse",
-    "data":"[
-        [\"therealsosanto\",\"8487757f206843668a4c39859c7fbc89\",0], 
-        [\"therealbrad69\",\"8d1c61f0704c4d9ab5f8dfa735247e34\",0], 
-        [\"therealenderboss\",\"2194c8c742b0452d9a3ecd3bd1835013\",0]
-    ]",
-    "mId":0
-}
-```
-## PlayerDetails
-```
-{
-    "type":"playerDetails",
-    "data":"c2e675a0-1477-4842-a169-335019da9f40"
-}
-```
-Response
-```
-{
-    "type":"playerResponse",
-    "data":"{
-        "bids":[{"highestOwn":500,"highestBid":20000,"itemName":"Young Dragon Fragment","auctionId":"6f6c86ec4ef444b79c7d0c4d93ce3e6c","end":"2019-11-25T20:04:39.9410000Z"}],
-        "auctions":[{"auctionId":"966b091c3f9842c5b736d7c1be1649e0","highestBid":402500,"itemName":"Super Compactor 3000","end":"2019-12-17T20:21:38.5920000Z"}]
-}
-```
-
-## ItemPrices
-```
-{
-    "type":"itemPrices",
-    "data":"{"name":"Aspect of the End",reforge:18,enchantments:[[37,6]]}"
-}
-```
-See [Enchantments](https://github.com/Ekwav/HypixelSkyblock/blob/72690669f317b85329aa7d468d21dbb2f04b2fcc/Data/Enchantments.cs)
-for the enum values. The first Element in the index is the type, and the second is its level.
-
-Response
-```
-"type":"itemResponse",
-"data":[{"end":"12:00:00 26.11.2019","price":129000}]
-
-```
-Item Prices are returned as `average per hour` or `average per 3 hours` (when more than a week is requested).
-
 ## AuctionDetails
 ```
 "type":"auctionDetails",
@@ -604,3 +550,30 @@ Caution: this can only be executed once for every user.
 }
 ```
 The `uniqueId` has to match `refId` from `getRefInfo`
+
+
+## activeAuctions
+Filterable command that returns active auctions.
+It has the extra option of `order` wich determines in what order auctions are returned.
+Valid options for `order` are:
+* `0` order by relevance, currently same as highest price
+* `1` HIGHEST_PRICE
+* `2` LOWEST_PRICE
+* `4` ENDING_SOON
+
+```
+{
+    type:"activeAuctions",
+    data:{"name":"ASPECT_OF_THE_END","order":2,"filter":{}}
+}
+```
+Response:
+```
+[{
+end: "2021-07-08T19:07:27.0000000Z"
+playerName: "Bactar1on"
+price: 300000
+seller: "69ca793c1feb42ca9bfcc8c1095958ac"
+uuid: "aff519437ff842fb9c68acc86d083389"
+},...]
+```

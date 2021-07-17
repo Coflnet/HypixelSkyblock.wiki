@@ -577,3 +577,25 @@ seller: "69ca793c1feb42ca9bfcc8c1095958ac"
 uuid: "aff519437ff842fb9c68acc86d083389"
 },...]
 ```
+
+## conMc
+Connect an user to a minecraft account to allow for advanced features.
+```
+{
+    type:"conMc",
+    data:"playerUuid"
+}
+```
+Response:
+```
+{
+    "bid":123
+}
+```
+The response is a validation challenge. 
+The player has to create an auction or bid on another with the last 3 digits set to that value within 10 min to validate the account connection.   
+Valid Options 
+* `123` bid on an auction
+* `8439123` bid on an auction
+* creating auction for `123`
+* creating an auction for `53123`

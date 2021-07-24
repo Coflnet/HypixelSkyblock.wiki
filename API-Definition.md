@@ -599,3 +599,23 @@ Valid Options
 * `8439123` bid on an auction
 * creating auction for `123`
 * creating an auction for `53123`
+
+## filterFor
+Returns the filters with options for a given item.
+```
+{
+    type:"filterFor",
+    data:"ASPECT_OF_THE_END"
+}
+```
+Response:
+```
+[{
+longType: "Equal"
+name: "Reforge"
+options: ["ambered", "ancient", "Auspicious", "awkward", "Bizarre", …]
+type: 1
+}[
+```
+The response is the same as with `getFilter` just as an array because all options are returned at once.
+It is planed to filter the available options at some point (currently that is not the case)
